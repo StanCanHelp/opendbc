@@ -120,6 +120,11 @@ class FordF150LightningPlatform(FordCANFDPlatformConfig):
 
 
 class CAR(Platforms):
+FORD_TRANSIT_CONNECT_LWB = FordPlatformConfig(
+    [FordCarDocs("Ford Transit Connect 2020")],
+    CarSpecs(wheelbase=2.70, steerRatio=13.0),
+  )
+  
   FORD_BRONCO_SPORT_MK1 = FordPlatformConfig(
     [FordCarDocs("Ford Bronco Sport 2021-24")],
     CarSpecs(wheelbase=2.67, steerRatio=17.7),

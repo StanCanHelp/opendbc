@@ -120,7 +120,7 @@ class FordF150LightningPlatform(FordCANFDPlatformConfig):
 
 
 class CAR(Platforms):
-FORD_TRANSIT_CONNECT_LWB = FordPlatformConfig(
+  FORD_TRANSIT_CONNECT_LWB = FordPlatformConfig(
     [FordCarDocs("Ford Transit Connect 2020")],
     CarSpecs(wheelbase=2.70, steerRatio=13.0),
   )
